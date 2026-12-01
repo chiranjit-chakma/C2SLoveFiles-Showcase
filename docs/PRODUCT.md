@@ -25,6 +25,12 @@ Browser processing keeps supported operations on the user's device. Desktop and 
 - Local processing where supported and explicit handling of server-dependent work.
 - Validation of generated files with format-aware parsers and workflow tests.
 
+## December 2026 interface refresh
+
+The application now uses a warmer archive-inspired identity: parchment surfaces, deep evergreen actions, teal selection accents and copper document details, with bundled IBM Plex Sans and Plex Mono typography. The empty upload area is larger and centred; once files are added it becomes a compact bar. Operations are presented as a single, readable list rather than a grid of marketing cards. Mobile typography and touch targets were increased, and administration uses clearer task groups, section descriptions, simplified plan limits and a separated danger zone for destructive code actions.
+
+The public site currently runs browser-supported workflows. Server-dependent native processing is not deployed publicly.
+
 ## Practical limits
 
 Office-to-PDF layout can depend on fonts and the native rendering engine. OCR depends on language data and image quality. Rasterized PDF operations can discard selectable text and vector information. A crop can leave underlying content intact and must not be treated as redaction. Users should inspect generated outputs before relying on them.

@@ -6,6 +6,28 @@
 
 C2S brings mixed files into one workflow: upload, select, choose an operation, review the processing plan and download the results. It combines browser processing with a Windows desktop application and a local Python service for operations that require native document engines.
 
+## Current release
+
+The public application was refreshed in December 2026 with a warmer, document-focused identity: parchment surfaces, deep evergreen actions, bundled IBM Plex typography, a larger upload area, clearer mobile controls and simplified administration screens.
+
+- **Live:** [c2slovefiles.web.app](https://c2slovefiles.web.app/)
+- **Public availability:** browser-supported workflows run locally in the browser.
+- **Not publicly deployed:** native Office, OCR, PDF/A and other server-dependent engines. The public site does not contain a FastAPI processing backend.
+
+## Screenshots
+
+| Workspace | Mobile |
+|---|---|
+| ![Desktop workspace](docs/screenshots/workspace-desktop.png) | ![Mobile workspace](docs/screenshots/workspace-mobile.png) |
+
+| Tools library | Settings |
+|---|---|
+| ![Tools library](docs/screenshots/tools.png) | ![Settings](docs/screenshots/settings.png) |
+
+| Convert + Merge results | Dark theme |
+|---|---|
+| ![Convert and merge results](docs/screenshots/convert-merge-results.png) | ![Dark theme](docs/screenshots/dark-theme.png) |
+
 ## What the project does
 
 - Converts supported document, spreadsheet, presentation, image and text formats.
@@ -29,6 +51,16 @@ Supported outputs depend on the selected input, processing mode and available en
 | Web hosting | Firebase Hosting and an installable web application |
 
 The shared capability registry connects tool discovery, compatibility checks and execution planning. Tests inspect generated documents as well as interface behavior; a successful request alone is insufficient to establish a valid conversion.
+
+## Verification highlights
+
+- 1,023 frontend unit tests passing.
+- All 123 declared local conversion routes exercised in a real browser with real fixtures and independent output checks.
+- All 44 declared local processing routes exercised in a real browser.
+- 251 backend tool/security tests passing, plus curated API, batch-limit and admin suites.
+- Live production checks for image conversion, PDF merge, mixed Convert + Merge, failure isolation, installable manifest and accessibility (axe: zero reported violations at desktop and mobile).
+
+These results describe the tested build and local engines. They do not establish a publicly deployed native processing service.
 
 ## Architecture at a glance
 

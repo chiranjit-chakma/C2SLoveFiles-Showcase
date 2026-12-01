@@ -10,6 +10,12 @@ Frontend unit and component tests check planning, compatibility and interface be
 
 Output validation uses independent readers where practical. Tests inspect document members, page counts, content and operation-specific properties instead of treating a successful process exit as proof of fidelity.
 
+## Current verification snapshot
+
+The current build has 1,023 passing frontend unit tests. In a real browser, all 123 declared local conversion routes and all 44 declared local processing routes were exercised with real fixtures and independently validated outputs. Backend tool/security suites passed 251 tests, alongside curated API, batch-limit, migration and admin-flow suites. Live production checks covered image conversion, PDF merge, mixed Convert + Merge, partial-failure isolation, PWA manifest, security headers and accessibility.
+
+These checks cover the tested build and local engines. They do not establish a public native processing backend, physical-device acceptance or every server route.
+
 ## Deployment boundaries
 
 Firebase Hosting serves the public application. Browser availability is distinct from availability of a public native service. Local and desktop engines must be installed or packaged with their runtime resources. External service availability, provider access and physical-device acceptance require separate evidence.
